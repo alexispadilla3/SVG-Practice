@@ -1,0 +1,17 @@
+svg{
+    max-width: 60px;
+    fill: rgb(0, 255, 170);
+}
+
+#dot{
+    fill: black;
+}
+
+svg:hover{
+    transform: scale(1.1);
+fill: blue;
+}
+
+#dot:hover{
+    fill: rgb(255, 0, 0);
+}
